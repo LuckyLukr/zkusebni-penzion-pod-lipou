@@ -102,14 +102,48 @@
       </div>
     </section>
     </div>
-    <div id="reservation_484326e9" class="jean-motion-layer" data-jean-reveal="true" data-section-id="reservation_484326e9" data-section-type="reservation">
+    <div class="jean-motion-layer" data-jean-reveal="true" id="reservation_484326e9" data-section-id="reservation_484326e9" data-section-type="reservation">
     <section id="reservation" class="py-20 lg:py-28 jean-section-shell" style="background-color:var(--color-surface-tint)">
-      <div class="max-w-3xl mx-auto px-6 flex flex-col items-center gap-8 text-center">
-        <h2 class="text-3xl lg:text-4xl font-bold jean-heading-ruled" data-block-id="blk_acbb8c32" data-block-type="text.heading" style="color:var(--color-text);font-family:var(--font-heading)">Rezervace</h2>
-        <div class="flex flex-col gap-3 max-w-2xl"><div><p data-block-id="blk_f1bda2bf" data-block-type="text.paragraph" style="color:var(--color-text);line-height:1.6;font-weight:400">Vyberte si termín — nebo nám zavolejte a domluvíme se.</p></div></div>
-        <p class="text-sm" data-jean-function-inactive="true" style="color:var(--color-muted)">Online rezervace zatím nepřijímáme.</p>
-        <div><div data-block-id="reservation_484326e9_contact" data-block-type="button"><a href="/napiste-nam.html#section_contact" style="display:inline-block;padding:.75rem 1.75rem;font-weight:600;border-radius:0.75rem;color:var(--color-primary);background:transparent;border:2px solid var(--color-primary)">Kontaktujte nás</a></div></div>
-        
+      <div class="max-w-4xl mx-auto px-6">
+        <h2 class="text-3xl lg:text-4xl font-bold text-center mb-5 jean-heading-ruled" data-jean-rule-align="center" data-block-id="blk_acbb8c32" data-block-type="text.heading" style="color:var(--color-text);font-family:var(--font-heading)">Rezervace</h2>
+        <div class="max-w-3xl mx-auto text-center mb-10 flex flex-col gap-4"><div><p data-block-id="blk_f1bda2bf" data-block-type="text.paragraph" style="color:var(--color-text);line-height:1.6;font-weight:400">Vyberte si termín — nebo nám zavolejte a domluvíme se.</p></div></div>
+        <div class="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-8 items-start">
+          <div class="flex flex-col gap-4">
+            
+          </div>
+          <form class="jean-card-face p-6 jean-card-corner flex flex-col gap-4" data-jean-capability="reservation" noValidate>
+            <input type="text" name="_hp" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="grid grid-cols-2 gap-3">
+              <div class="flex flex-col gap-1">
+                <label class="text-sm font-medium" style="color:var(--color-text)">Datum <span style="color:var(--color-primary)">*</span></label>
+                <input type="date" name="date" required class="w-full px-4 py-2.5 rounded-xl border text-sm outline-none" style="border-color:var(--color-line);background:var(--color-bg);color:var(--color-text)">
+              </div>
+              <div class="flex flex-col gap-1">
+                <label class="text-sm font-medium" style="color:var(--color-text)">Čas <span style="color:var(--color-primary)">*</span></label>
+                <input type="time" name="time" required class="w-full px-4 py-2.5 rounded-xl border text-sm outline-none" style="border-color:var(--color-line);background:var(--color-bg);color:var(--color-text)">
+              </div>
+            </div>
+            <div class="flex flex-col gap-1">
+              <label class="text-sm font-medium" style="color:var(--color-text)">Počet osob</label>
+              <input type="number" name="party" min="1" max="50" value="1" class="w-full px-4 py-2.5 rounded-xl border text-sm outline-none" style="border-color:var(--color-line);background:var(--color-bg);color:var(--color-text)">
+            </div>
+            <div class="flex flex-col gap-1">
+              <label class="text-sm font-medium" style="color:var(--color-text)">Jméno <span style="color:var(--color-primary)">*</span></label>
+              <input type="text" name="name" required class="w-full px-4 py-2.5 rounded-xl border text-sm outline-none" style="border-color:var(--color-line);background:var(--color-bg);color:var(--color-text)">
+            </div>
+            <div class="flex flex-col gap-1">
+              <label class="text-sm font-medium" style="color:var(--color-text)">E-mail <span style="color:var(--color-primary)">*</span></label>
+              <input type="email" name="email" required class="w-full px-4 py-2.5 rounded-xl border text-sm outline-none" style="border-color:var(--color-line);background:var(--color-bg);color:var(--color-text)">
+            </div>
+            <p class="text-sm" data-jean-slot="status" hidden></p>
+            <button type="submit" class="w-full py-3 font-semibold disabled:opacity-60 transition-opacity" style="border-radius:0.75rem;color:var(--color-primary);background-color:transparent;border:2px solid var(--color-primary);cursor:pointer">Odeslat rezervaci</button>
+          </form>
+          <div class="jean-card-face p-6 jean-card-corner flex flex-col items-center gap-5 text-center" data-jean-slot="success" style="display:none">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--color-primary)"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            <h3 class="text-xl font-semibold" style="color:var(--color-text)">Rezervace přijata!</h3>
+            <p style="color:var(--color-muted)">Potvrzení jsme zaslali na Váš e-mail.</p>
+          </div>
+        </div>
       </div>
     </section>
     </div>
@@ -625,7 +659,7 @@
     <script>
 (function () {
   "use strict";
-  var CFG = {"apiUrl":"https://jeanai.onrender.com","siteId":"567a5016-862b-4fc9-9fbe-e47086a1e077","forms":{"contact_form":"0a33fa81-fa60-448b-805a-f2d92d5e5834","enquiry_form":null,"waitlist":null,"newsletter_signup":false,"reservation":null,"suggestions":false},"widgets":["gallery","events"],"waits":[],"dualMounts":["suggestions"],"slotMinutes":60,"resourceTimezone":"UTC","turnstile":null,"preview":false,"copy":{"submitting":"Odesílám…","success":"Děkujeme! Ozveme se co nejdřív.","successReservation":"Rezervace přijata. Potvrzení jsme poslali na e-mail.","successReservationNoMail":"Rezervace přijata, máme ji zapsanou. Potvrzovací e-mail tentokrát neposíláme.","deposit":{"awaiting":"Rezervace přijata — potvrdí se, jakmile dorazí záloha. Pokyny k platbě jsme poslali i na e-mail.","awaitingNoMail":"Rezervace přijata — potvrdí se, jakmile dorazí záloha. Údaje k platbě si prosím uložte, e-mailem je tentokrát neposíláme.","title":"Zálohu pošlete převodem","scan":"Naskenujte QR kód v aplikaci své banky, nebo zadejte platbu ručně.","amount":"Částka","account":"Číslo účtu","iban":"IBAN","symbol":"Variabilní symbol","message":"Zpráva pro příjemce","due":"Nedorazí-li záloha do {due}, rezervace se zruší."},"errorDateRequired":"Vyberte prosím datum a čas.","errorFullyBooked":"Tenhle termín je bohužel obsazený. Zkuste jiný.","successNewsletter":"Hotovo — odběr potvrzen.","successEnquiry":"Poptávka odeslána! Děkujeme za Váš zájem. Ozveme se Vám co nejdříve.","successSuggestion":"Děkujeme! Podnět jsme přijali. Na webu se objeví, až ho schválí správce.","alreadySubscribed":"Tuhle adresu už v seznamu máme.","successWaitlist":"Přidáni na čekací listinu! Dáme Vám vědět, jakmile se uvolní místo.","errorEmailRequired":"Vyplňte prosím e-mail.","errorEmailInvalid":"Zkontrolujte prosím tvar e-mailu.","errorRequired":"Vyplňte prosím všechna pole.","errorGeneric":"Odeslání se nepodařilo. Zkuste to prosím znovu.","errorNetwork":"Nepodařilo se spojit se serverem. Zkuste to prosím znovu.","errorTurnstile":"Prosím dokončete bezpečnostní ověření.","previewNotice":"Náhled: na živém webu se formulář opravdu odešle.","agree":{"label":"Souhlasím","pressedMark":"✓ ","note":"Počet souhlasů je orientační.","similarOne":"Podobný podnět už tu je — souhlasíte s ním?","similarMany":"Podobné podněty už tu jsou — souhlasíte s některým?","preview":"Náhled: na živém webu se souhlas započítá.","challengeUnavailable":"Bezpečnostní ověření se nepodařilo načíst. Zkontrolujte připojení nebo blokování obsahu a zkuste to znovu."},"reply":{"open":"Odpovědět","textLabel":"Vaše odpověď","nameLabel":"Jméno (nepovinné)","submit":"Odeslat odpověď","moderation":"Odpověď se na webu objeví, až ji schválí správce.","success":"Děkujeme! Odpověď jsme přijali. Na webu se objeví, až ji schválí správce.","anonymous":"Návštěvník","more":"Další odpovědi","preview":"Náhled: na živém webu se odpověď opravdu odešle.","maxText":400,"maxName":60},"errorsByCode":{"runtime_inactive":"Interaktivní funkce tohoto webu jsou dočasně pozastavené.","function_switched_off":"Tato funkce je teď na webu vypnutá.","site_owner_deleted":"Interaktivní funkce tohoto webu už nejsou k dispozici.","service_unavailable":"Služba je dočasně nedostupná. Zkuste to prosím za chvíli.","newsletter_unavailable":"Přihlášení k odběru je dočasně nedostupné. Zkuste to prosím později.","reservations_unavailable":"Rezervace jsou dočasně nedostupné. Zkuste to prosím později.","waitlist_unavailable":"Pořadník je dočasně nedostupný. Zkuste to prosím později.","rate_limited":"Zkoušíte to příliš často. Počkejte prosím chvíli a zkuste to znovu.","form_daily_limit":"Formulář dnes přijal maximální počet zpráv. Zkuste to prosím zítra.","daily_limit":"Web dnes přijal maximum podnětů. Zkuste to prosím zítra.","too_many_files":"K podnětu patří jedna fotka.","site_files_full":"Web teď nemůže přijmout další fotku. Zkuste to prosím později.","photo_too_large":"Fotka je příliš velká. Zkuste prosím menší, do 5 MB.","photo_unreadable":"Fotku se nepodařilo přečíst. Pošlete prosím JPEG, PNG nebo WebP.","photo_empty":"Fotka je prázdná. Vyberte prosím soubor znovu.","photo_busy":"Fotku teď nestíháme zpracovat. Zkuste to prosím za chvíli.","title_required":"Doplňte prosím krátký nadpis.","text_required":"Napište prosím, o co jde.","text_too_long":"Podnět je moc dlouhý — zkraťte ho prosím, počítadlo pod polem ukazuje, kolik místa zbývá.","invalid_photo":"Fotku se nepodařilo přiřadit. Zkuste ji prosím vybrat znovu.","vote_entry_limit":"Z vašeho připojení už s tímto podnětem souhlasilo víc lidí. Další souhlas teď přidat nejde.","vote_daily_limit":"Dnes jste souhlasili s mnoha podněty. Zkuste to prosím zítra.","voter_required":"Souhlas se nepodařilo započítat. Načtěte prosím stránku znovu.","reply_voter_required":"Odpověď se nepodařilo odeslat. Načtěte prosím stránku znovu.","reply_to_reply":"Odpovědět jde jen na podnět, ne na jinou odpověď.","reply_entry_limit":"K tomuto podnětu už z vašeho připojení přišlo víc odpovědí. Další teď poslat nejde.","reply_daily_limit":"Dnes jste poslali mnoho odpovědí. Zkuste to prosím zítra.","reply_takes_no_photo":"K odpovědi nejde přiložit fotku — fotka patří k podnětu.","invalid_parent":"Odpověď se nepodařilo přiřadit k podnětu. Načtěte prosím stránku znovu.","slot_unavailable":"Zvolený termín je plně obsazen. Vyberte prosím jiný termín.","outside_schedule":"Zvolený čas je mimo otevírací dobu. Vyberte prosím jiný termín.","blackout_period":"V tomto období nepřijímáme rezervace. Vyberte prosím jiný termín.","resource_not_bookable":"Tato položka právě nepřijímá rezervace.","reservation_window_invalid":"Zvolený termín nelze rezervovat. Zkontrolujte prosím datum a čas.","email_required":"Vyplňte prosím e-mailovou adresu.","email_invalid":"Zadejte prosím platnou e-mailovou adresu.","turnstile_missing":"Nepodařilo se ověřit, že nejste robot. Načtěte prosím stránku znovu.","turnstile_failed":"Ověření se nezdařilo. Zkuste to prosím znovu.","not_found":"Tuto stránku se nepodařilo najít.","form_not_found":"Tento formulář už není dostupný.","suggestion_not_found":"Tento podnět už na webu není.","resource_not_found":"Tato položka už není dostupná.","reservation_not_found":"Rezervaci se nepodařilo najít. Zkontrolujte prosím odkaz z potvrzovacího e-mailu.","reservation_not_cancellable":"Tuto rezervaci už nelze zrušit. Ozvěte se nám prosím přímo.","confirmation_invalid":"Tento potvrzovací odkaz už neplatí.","confirmation_expired":"Platnost potvrzovacího odkazu vypršela. Přihlaste se prosím k odběru znovu.","submission_failed":"Zprávu se nepodařilo odeslat. Zkuste to prosím znovu.","spam_protection_unsupported":"Formulář je dočasně mimo provoz. Zkuste to prosím později.","site_not_found":"Tento web už není dostupný.","storage_unavailable":"Fotku se nepodařilo uložit. Zkuste to prosím znovu.","visitor_authored_collection":"Tento obsah může přidat jen návštěvník webu.","invalid_request":"Odeslaná data nejsou úplná. Zkontrolujte prosím formulář a zkuste to znovu."}}};
+  var CFG = {"apiUrl":"https://jeanai.onrender.com","siteId":"567a5016-862b-4fc9-9fbe-e47086a1e077","forms":{"contact_form":"0a33fa81-fa60-448b-805a-f2d92d5e5834","enquiry_form":null,"waitlist":null,"newsletter_signup":false,"reservation":"res_cbeb53dfcc5644e0a219d7089519ece5","suggestions":false},"widgets":["gallery","events"],"waits":[],"dualMounts":["suggestions"],"slotMinutes":60,"resourceTimezone":"UTC","turnstile":null,"preview":false,"copy":{"submitting":"Odesílám…","success":"Děkujeme! Ozveme se co nejdřív.","successReservation":"Rezervace přijata. Potvrzení jsme poslali na e-mail.","successReservationNoMail":"Rezervace přijata, máme ji zapsanou. Potvrzovací e-mail tentokrát neposíláme.","deposit":{"awaiting":"Rezervace přijata — potvrdí se, jakmile dorazí záloha. Pokyny k platbě jsme poslali i na e-mail.","awaitingNoMail":"Rezervace přijata — potvrdí se, jakmile dorazí záloha. Údaje k platbě si prosím uložte, e-mailem je tentokrát neposíláme.","title":"Zálohu pošlete převodem","scan":"Naskenujte QR kód v aplikaci své banky, nebo zadejte platbu ručně.","amount":"Částka","account":"Číslo účtu","iban":"IBAN","symbol":"Variabilní symbol","message":"Zpráva pro příjemce","due":"Nedorazí-li záloha do {due}, rezervace se zruší."},"errorDateRequired":"Vyberte prosím datum a čas.","errorFullyBooked":"Tenhle termín je bohužel obsazený. Zkuste jiný.","successNewsletter":"Hotovo — odběr potvrzen.","successEnquiry":"Poptávka odeslána! Děkujeme za Váš zájem. Ozveme se Vám co nejdříve.","successSuggestion":"Děkujeme! Podnět jsme přijali. Na webu se objeví, až ho schválí správce.","alreadySubscribed":"Tuhle adresu už v seznamu máme.","successWaitlist":"Přidáni na čekací listinu! Dáme Vám vědět, jakmile se uvolní místo.","errorEmailRequired":"Vyplňte prosím e-mail.","errorEmailInvalid":"Zkontrolujte prosím tvar e-mailu.","errorRequired":"Vyplňte prosím všechna pole.","errorGeneric":"Odeslání se nepodařilo. Zkuste to prosím znovu.","errorNetwork":"Nepodařilo se spojit se serverem. Zkuste to prosím znovu.","errorTurnstile":"Prosím dokončete bezpečnostní ověření.","previewNotice":"Náhled: na živém webu se formulář opravdu odešle.","agree":{"label":"Souhlasím","pressedMark":"✓ ","note":"Počet souhlasů je orientační.","similarOne":"Podobný podnět už tu je — souhlasíte s ním?","similarMany":"Podobné podněty už tu jsou — souhlasíte s některým?","preview":"Náhled: na živém webu se souhlas započítá.","challengeUnavailable":"Bezpečnostní ověření se nepodařilo načíst. Zkontrolujte připojení nebo blokování obsahu a zkuste to znovu."},"reply":{"open":"Odpovědět","textLabel":"Vaše odpověď","nameLabel":"Jméno (nepovinné)","submit":"Odeslat odpověď","moderation":"Odpověď se na webu objeví, až ji schválí správce.","success":"Děkujeme! Odpověď jsme přijali. Na webu se objeví, až ji schválí správce.","anonymous":"Návštěvník","more":"Další odpovědi","preview":"Náhled: na živém webu se odpověď opravdu odešle.","maxText":400,"maxName":60},"errorsByCode":{"runtime_inactive":"Interaktivní funkce tohoto webu jsou dočasně pozastavené.","function_switched_off":"Tato funkce je teď na webu vypnutá.","site_owner_deleted":"Interaktivní funkce tohoto webu už nejsou k dispozici.","service_unavailable":"Služba je dočasně nedostupná. Zkuste to prosím za chvíli.","newsletter_unavailable":"Přihlášení k odběru je dočasně nedostupné. Zkuste to prosím později.","reservations_unavailable":"Rezervace jsou dočasně nedostupné. Zkuste to prosím později.","waitlist_unavailable":"Pořadník je dočasně nedostupný. Zkuste to prosím později.","rate_limited":"Zkoušíte to příliš často. Počkejte prosím chvíli a zkuste to znovu.","form_daily_limit":"Formulář dnes přijal maximální počet zpráv. Zkuste to prosím zítra.","daily_limit":"Web dnes přijal maximum podnětů. Zkuste to prosím zítra.","too_many_files":"K podnětu patří jedna fotka.","site_files_full":"Web teď nemůže přijmout další fotku. Zkuste to prosím později.","photo_too_large":"Fotka je příliš velká. Zkuste prosím menší, do 5 MB.","photo_unreadable":"Fotku se nepodařilo přečíst. Pošlete prosím JPEG, PNG nebo WebP.","photo_empty":"Fotka je prázdná. Vyberte prosím soubor znovu.","photo_busy":"Fotku teď nestíháme zpracovat. Zkuste to prosím za chvíli.","title_required":"Doplňte prosím krátký nadpis.","text_required":"Napište prosím, o co jde.","text_too_long":"Podnět je moc dlouhý — zkraťte ho prosím, počítadlo pod polem ukazuje, kolik místa zbývá.","invalid_photo":"Fotku se nepodařilo přiřadit. Zkuste ji prosím vybrat znovu.","vote_entry_limit":"Z vašeho připojení už s tímto podnětem souhlasilo víc lidí. Další souhlas teď přidat nejde.","vote_daily_limit":"Dnes jste souhlasili s mnoha podněty. Zkuste to prosím zítra.","voter_required":"Souhlas se nepodařilo započítat. Načtěte prosím stránku znovu.","reply_voter_required":"Odpověď se nepodařilo odeslat. Načtěte prosím stránku znovu.","reply_to_reply":"Odpovědět jde jen na podnět, ne na jinou odpověď.","reply_entry_limit":"K tomuto podnětu už z vašeho připojení přišlo víc odpovědí. Další teď poslat nejde.","reply_daily_limit":"Dnes jste poslali mnoho odpovědí. Zkuste to prosím zítra.","reply_takes_no_photo":"K odpovědi nejde přiložit fotku — fotka patří k podnětu.","invalid_parent":"Odpověď se nepodařilo přiřadit k podnětu. Načtěte prosím stránku znovu.","slot_unavailable":"Zvolený termín je plně obsazen. Vyberte prosím jiný termín.","outside_schedule":"Zvolený čas je mimo otevírací dobu. Vyberte prosím jiný termín.","blackout_period":"V tomto období nepřijímáme rezervace. Vyberte prosím jiný termín.","resource_not_bookable":"Tato položka právě nepřijímá rezervace.","reservation_window_invalid":"Zvolený termín nelze rezervovat. Zkontrolujte prosím datum a čas.","email_required":"Vyplňte prosím e-mailovou adresu.","email_invalid":"Zadejte prosím platnou e-mailovou adresu.","turnstile_missing":"Nepodařilo se ověřit, že nejste robot. Načtěte prosím stránku znovu.","turnstile_failed":"Ověření se nezdařilo. Zkuste to prosím znovu.","not_found":"Tuto stránku se nepodařilo najít.","form_not_found":"Tento formulář už není dostupný.","suggestion_not_found":"Tento podnět už na webu není.","resource_not_found":"Tato položka už není dostupná.","reservation_not_found":"Rezervaci se nepodařilo najít. Zkontrolujte prosím odkaz z potvrzovacího e-mailu.","reservation_not_cancellable":"Tuto rezervaci už nelze zrušit. Ozvěte se nám prosím přímo.","confirmation_invalid":"Tento potvrzovací odkaz už neplatí.","confirmation_expired":"Platnost potvrzovacího odkazu vypršela. Přihlaste se prosím k odběru znovu.","submission_failed":"Zprávu se nepodařilo odeslat. Zkuste to prosím znovu.","spam_protection_unsupported":"Formulář je dočasně mimo provoz. Zkuste to prosím později.","site_not_found":"Tento web už není dostupný.","storage_unavailable":"Fotku se nepodařilo uložit. Zkuste to prosím znovu.","visitor_authored_collection":"Tento obsah může přidat jen návštěvník webu.","invalid_request":"Odeslaná data nejsou úplná. Zkontrolujte prosím formulář a zkuste to znovu."}},"event":{"name":"Degustace vín 16. 1. 2027","date":"2027-01-16","time":null,"copy":{"full":"Akce je už plně obsazená.","tooMany":"Tolik volných míst už akce nemá. Zkuste menší počet osob.","over":"Přihlašování na tuto akci už skončilo.","closed":"Přihlašování na tuto akci je zavřené.","notYet":"Na tuto akci se zatím nejde přihlásit."}}};
 
 function jeanTzOffsetMs(ts, timeZone) {
   // NOTE: no backticks and no dollar-brace anywhere inside these two function
@@ -1005,6 +1039,81 @@ function jeanZonedWallClockToUtc(local, timeZone) {
     return "rsv_" + Date.now() + "_" + Math.random().toString(16).slice(2, 10);
   }
 
+
+  function putAway(form, names, type) {
+    // Every control of that name: an hour offered as radio buttons is several (review round 3).
+    var inputs = [];
+    for (var i = 0; i < names.length && !inputs.length; i += 1) inputs = form.querySelectorAll('[name="' + names[i] + '"]');
+    if (!inputs.length) inputs = form.querySelectorAll('input[type="' + type + '"]');
+    var first = null;
+    for (var n = 0; n < inputs.length; n += 1) {
+      var box = putAwayOne(form, inputs[n]);
+      first = first || box;
+    }
+    return first;
+  }
+
+  function putAwayOne(form, input) {
+    input.required = false;
+    var box = input;
+    while (box.parentNode && box.parentNode !== form && box.parentNode.querySelectorAll("input, select, textarea, button").length === 1) box = box.parentNode;
+    box.style.display = "none";
+    if (input.id) {
+      var label = form.querySelector('label[for="' + input.id + '"]');
+      if (label) label.style.display = "none";
+    }
+    var row = box.parentNode;
+    if (row && row !== form && Array.prototype.every.call(row.children, function (el) { return el.style.display === "none"; })) row.style.display = "none";
+    while (box.parentNode && box.parentNode !== form) box = box.parentNode;
+    return box;
+  }
+
+  function closeEvent(form, text) {
+    say(form, text, "info");
+    lock(form, true);
+  }
+
+  /** When the event starts — the end of its day where the site does not know the hour. */
+  function eventStart() {
+    return jeanZonedWallClockToUtc(CFG.event.date + "T" + (CFG.event.time || "23:59"), CFG.resourceTimezone);
+  }
+
+  function eventRefusal(result) {
+    // With no hour known the places are counted for the hour the guest typed: another hour may be free, and the form's own words say so.
+    var code = result.data && result.data.errorCode;
+    // The day is the event's, never the guest's to change: too far ahead is „not yet“, a booking switched off is „closed“ (review round 2).
+    if (code === "reservation_window_invalid") return eventStart().getTime() < Date.now() ? CFG.event.copy.over : CFG.event.copy.notYet;
+    if (code === "resource_not_bookable" || code === "blackout_period") return CFG.event.copy.closed;
+    if (!CFG.event.time) return "";
+    if (code === "slot_unavailable") return result.data.slots_remaining > 0 ? CFG.event.copy.tooMany : CFG.event.copy.full;
+    return result.status === 409 ? CFG.event.copy.closed : "";
+  }
+
+  function bindEvent(form) {
+    var ev = CFG.event;
+    var first = putAway(form, ["date","datum"], "date");
+    if (ev.time) putAway(form, ["time", "cas", "čas"], "time");
+    var line = document.createElement("p");
+    line.className = "jean-reservation-event";
+    line.style.cssText = "margin:0;font-weight:600";
+    var day = Number(ev.date.slice(8)) + ". " + Number(ev.date.slice(5, 7)) + ". " + ev.date.slice(0, 4);
+    line.textContent = ev.name + (ev.name.slice(-day.length) === day ? "" : ", " + day) + (ev.time ? ", " + ev.time : "");
+    form.insertBefore(line, first || form.firstChild);
+    if (CFG.preview) return true;
+    var start = eventStart();
+    if (start.getTime() < Date.now()) { closeEvent(form, ev.copy.over); return true; }
+    if (!ev.time) return true;
+    var end = new Date(start.getTime() + CFG.slotMinutes * 60 * 1000);
+    fetch(CFG.apiUrl + "/v1/public/availability/" + encodeURIComponent(CFG.forms.reservation) + "?date_from=" + encodeURIComponent(start.toISOString()) + "&date_to=" + encodeURIComponent(end.toISOString()))
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (seats) {
+        // A guest who has pressed meanwhile hears the answer to the press, never this one over it.
+        if (!form.jeanEventSent && seats && seats.within_schedule && !seats.blackout_conflict && seats.slots_remaining === 0) closeEvent(form, ev.copy.full);
+      })
+      .catch(function () { /* the form stands: the booking itself says whether there is a place */ });
+    return true;
+  }
+
   function bindForm(form, kind) {
     if (form.getAttribute("data-jean-bound") === "1") return;
     form.setAttribute("data-jean-bound", "1");
@@ -1015,7 +1124,7 @@ function jeanZonedWallClockToUtc(local, timeZone) {
     // useState, in the browser; static markup cannot bake a date without going
     // stale. Prefill at bind time instead, with the same UTC slice React used.
     // Only an EMPTY input: a value the page (or the visitor) set stays.
-    if (kind === "reservation") {
+    if (kind === "reservation" && !bindEvent(form)) {
       var dateInput = form.querySelector('input[type="date"]');
       if (dateInput && !dateInput.value) dateInput.value = new Date().toISOString().slice(0, 10);
     }
@@ -1139,6 +1248,9 @@ function jeanZonedWallClockToUtc(local, timeZone) {
           // resource config, not from anything the page could get wrong.
           var date = fieldValue(form, ["date","datum"]) || (form.querySelector('input[type="date"]') || {}).value || "";
           var time = fieldValue(form, ["time", "cas", "čas"]) || (form.querySelector('input[type="time"]') || {}).value || "";
+          form.jeanEventSent = true;
+          date = CFG.event.date;
+          time = CFG.event.time || time;
           if (!date || !time) { say(form, CFG.copy.errorDateRequired, "error"); lock(form, false); return; }
 
           // F99: the picked date and time are a wall clock at the BUSINESS.
@@ -1173,7 +1285,7 @@ function jeanZonedWallClockToUtc(local, timeZone) {
             else succeed(form, CFG.copy.successReservation);
           } else {
             // Only a full time is „full“ (hygiene H142 HY-880): any other refusal says its own reason.
-            say(form, result.data && result.data.errorCode === "slot_unavailable" ? CFG.copy.errorFullyBooked : errorText(result), "error");
+            say(form, eventRefusal(result) || (result.data && result.data.errorCode === "slot_unavailable" ? CFG.copy.errorFullyBooked : errorText(result)), "error");
           }
         } else if (kind === "waitlist") {
           // Its own endpoint, keyed by resource when the owner bound one and by
@@ -2306,6 +2418,6 @@ function jeanZonedWallClockToUtc(local, timeZone) {
       giveBack(cfg.t.offline);
     }).then(done, done);
   });
-})({"endpoint":"https://jeanai.onrender.com/v1/public/site-chat/567a5016-862b-4fc9-9fbe-e47086a1e077","key":"jean-reception:567a5016-862b-4fc9-9fbe-e47086a1e077","t":{"you":"Vy","reception":"Recepce","writing":"Píše odpověď…","busy":"Chvilku strpení — zkuste to prosím za okamžik znovu.","full":"Tenhle rozhovor skončil. Napište dotaz znovu a začne nový.","offline":"Odpověď se nepodařilo načíst. Zkuste to prosím znovu.","book":"Rezervovat","write":"Napsat zprávu","mail":"Napsat e-mail"},"handover":["reception_paused","function_switched_off","runtime_inactive","site_owner_deleted","site_not_found"],"fields":{"date":["date","datum"],"party":["party","pocet","počet","osoby"],"message":["message","zprava","zpráva","text"]},"bookHref":null,"writeHref":"/napiste-nam.html#section_contact","mailHref":null,"handKey":"jean-reception-handover:567a5016-862b-4fc9-9fbe-e47086a1e077","openEvent":"jean-reception-open","showEvent":"jean-window-show","lang":"cs","words":{"cs":{"label":"Zeptejte se","ai":"odpovídá AI","privacy":"Ochrana údajů","close":"Zavřít","field":"Váš dotaz","placeholder":"Napište dotaz…","send":"Odeslat","you":"Vy","reception":"Recepce","writing":"Píše odpověď…","busy":"Chvilku strpení — zkuste to prosím za okamžik znovu.","full":"Tenhle rozhovor skončil. Napište dotaz znovu a začne nový.","offline":"Odpověď se nepodařilo načíst. Zkuste to prosím znovu.","email":"E-mail","phone":"Telefon","handoverForm":"Napište nám prosím přes kontaktní formulář.","handoverEmail":"Napište nám prosím e-mailem:","handoverLater":"Zkuste to prosím později.","book":"Rezervovat","write":"Napsat zprávu","mail":"Napsat e-mail","msgName":"Jméno","msgEmail":"E-mail","msgText":"Zpráva","msgSend":"Odeslat zprávu","msgSent":"Zpráva je odeslaná — ozveme se vám e-mailem."},"en":{"label":"Ask us","ai":"answered by AI","privacy":"Privacy","close":"Close","field":"Your question","placeholder":"Type your question…","send":"Send","you":"You","reception":"Reception","writing":"Writing an answer…","busy":"One moment — please try again shortly.","full":"This conversation has ended. Ask again to start a new one.","offline":"The answer could not be loaded. Please try again.","email":"E-mail","phone":"Phone","handoverForm":"Please write to us through the contact form.","handoverEmail":"Please write to us by e-mail:","handoverLater":"Please try again later.","book":"Book","write":"Write to us","mail":"Send an e-mail","msgName":"Name","msgEmail":"E-mail","msgText":"Message","msgSend":"Send message","msgSent":"The message is sent — we will get back to you by e-mail."},"de":{"label":"Fragen Sie uns","ai":"Es antwortet eine KI","privacy":"Datenschutz","close":"Schließen","field":"Ihre Frage","placeholder":"Schreiben Sie Ihre Frage…","send":"Senden","you":"Sie","reception":"Rezeption","writing":"Die Antwort wird geschrieben…","busy":"Einen Moment bitte — versuchen Sie es gleich noch einmal.","full":"Dieses Gespräch ist beendet. Stellen Sie Ihre Frage neu, dann beginnt ein neues.","offline":"Die Antwort konnte nicht geladen werden. Bitte versuchen Sie es noch einmal.","email":"E-Mail","phone":"Telefon","handoverForm":"Bitte schreiben Sie uns über das Kontaktformular.","handoverEmail":"Bitte schreiben Sie uns per E-Mail:","handoverLater":"Bitte versuchen Sie es später noch einmal.","book":"Reservieren","write":"Nachricht schreiben","mail":"E-Mail schreiben","msgName":"Name","msgEmail":"E-Mail","msgText":"Nachricht","msgSend":"Nachricht senden","msgSent":"Die Nachricht ist gesendet — wir antworten Ihnen per E-Mail."}},"ownLabel":false,"labelLang":null})</script>
+})({"endpoint":"https://jeanai.onrender.com/v1/public/site-chat/567a5016-862b-4fc9-9fbe-e47086a1e077","key":"jean-reception:567a5016-862b-4fc9-9fbe-e47086a1e077","t":{"you":"Vy","reception":"Recepce","writing":"Píše odpověď…","busy":"Chvilku strpení — zkuste to prosím za okamžik znovu.","full":"Tenhle rozhovor skončil. Napište dotaz znovu a začne nový.","offline":"Odpověď se nepodařilo načíst. Zkuste to prosím znovu.","book":"Rezervovat","write":"Napsat zprávu","mail":"Napsat e-mail"},"handover":["reception_paused","function_switched_off","runtime_inactive","site_owner_deleted","site_not_found"],"fields":{"date":["date","datum"],"party":["party","pocet","počet","osoby"],"message":["message","zprava","zpráva","text"]},"bookHref":"#reservation_484326e9","writeHref":"/napiste-nam.html#section_contact","mailHref":null,"handKey":"jean-reception-handover:567a5016-862b-4fc9-9fbe-e47086a1e077","openEvent":"jean-reception-open","showEvent":"jean-window-show","lang":"cs","words":{"cs":{"label":"Zeptejte se","ai":"odpovídá AI","privacy":"Ochrana údajů","close":"Zavřít","field":"Váš dotaz","placeholder":"Napište dotaz…","send":"Odeslat","you":"Vy","reception":"Recepce","writing":"Píše odpověď…","busy":"Chvilku strpení — zkuste to prosím za okamžik znovu.","full":"Tenhle rozhovor skončil. Napište dotaz znovu a začne nový.","offline":"Odpověď se nepodařilo načíst. Zkuste to prosím znovu.","email":"E-mail","phone":"Telefon","handoverForm":"Napište nám prosím přes kontaktní formulář.","handoverEmail":"Napište nám prosím e-mailem:","handoverLater":"Zkuste to prosím později.","book":"Rezervovat","write":"Napsat zprávu","mail":"Napsat e-mail","msgName":"Jméno","msgEmail":"E-mail","msgText":"Zpráva","msgSend":"Odeslat zprávu","msgSent":"Zpráva je odeslaná — ozveme se vám e-mailem."},"en":{"label":"Ask us","ai":"answered by AI","privacy":"Privacy","close":"Close","field":"Your question","placeholder":"Type your question…","send":"Send","you":"You","reception":"Reception","writing":"Writing an answer…","busy":"One moment — please try again shortly.","full":"This conversation has ended. Ask again to start a new one.","offline":"The answer could not be loaded. Please try again.","email":"E-mail","phone":"Phone","handoverForm":"Please write to us through the contact form.","handoverEmail":"Please write to us by e-mail:","handoverLater":"Please try again later.","book":"Book","write":"Write to us","mail":"Send an e-mail","msgName":"Name","msgEmail":"E-mail","msgText":"Message","msgSend":"Send message","msgSent":"The message is sent — we will get back to you by e-mail."},"de":{"label":"Fragen Sie uns","ai":"Es antwortet eine KI","privacy":"Datenschutz","close":"Schließen","field":"Ihre Frage","placeholder":"Schreiben Sie Ihre Frage…","send":"Senden","you":"Sie","reception":"Rezeption","writing":"Die Antwort wird geschrieben…","busy":"Einen Moment bitte — versuchen Sie es gleich noch einmal.","full":"Dieses Gespräch ist beendet. Stellen Sie Ihre Frage neu, dann beginnt ein neues.","offline":"Die Antwort konnte nicht geladen werden. Bitte versuchen Sie es noch einmal.","email":"E-Mail","phone":"Telefon","handoverForm":"Bitte schreiben Sie uns über das Kontaktformular.","handoverEmail":"Bitte schreiben Sie uns per E-Mail:","handoverLater":"Bitte versuchen Sie es später noch einmal.","book":"Reservieren","write":"Nachricht schreiben","mail":"E-Mail schreiben","msgName":"Name","msgEmail":"E-Mail","msgText":"Nachricht","msgSend":"Nachricht senden","msgSent":"Die Nachricht ist gesendet — wir antworten Ihnen per E-Mail."}},"ownLabel":false,"labelLang":null})</script>
   </body>
 </html>
