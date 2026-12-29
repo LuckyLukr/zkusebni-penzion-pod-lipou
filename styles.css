@@ -945,9 +945,16 @@ body {
 .jean-widget .jean-room-price + .jean-room-ask:not([hidden]) { margin-top: 0.75rem; }
 
 /* T147 BR-5 — an empty hours or menu mount says nothing on the live page. */
+[data-section-id="section_gallery"][data-section-type="gallery"]:has(.jean-widget--gallery > .jean-widget-empty:only-child),
+:root:has([data-section-id="section_gallery"][data-section-type="gallery"] .jean-widget--gallery > .jean-widget-empty:only-child) a[href="#section_gallery"] { display: none; }
 [data-section-id="rooms_0e00459d"][data-section-type="rooms"]:has(.jean-widget--rooms > .jean-widget-empty:only-child),
 :root:has([data-section-id="rooms_0e00459d"][data-section-type="rooms"] .jean-widget--rooms > .jean-widget-empty:only-child) a[href="#rooms_0e00459d"] { display: none; }
 [data-section-id="section_menu"][data-section-type="menu"] .jean-widget--menu > .jean-widget-empty:only-child { display: none; }
+
+/* H112 HY-629 — a link to what waits off the live site, from any page, waits with it. */
+:root:not([data-jean-has-gallery]) a[data-jean-waits="gallery"] { display: none !important; }
+:root:not([data-jean-has-gallery]) .jean-burger-panel a[href="/#section_gallery"] { display: none !important; }
+:root:not([data-jean-has-gallery]) .jean-burger-panel a[href="#section_gallery"] { display: none !important; }
 
 /* 8z80 SD-34 — a card that is a door to a page */
 .jean-site-shell a.jean-card-link {
